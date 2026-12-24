@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puddlefish: privacy</title>
+<meta name="description" content="What the Puddlefish game keeps, what it shares, and the choices you have.">
+<style>
+  :root { --night:#1b1530; --deep:#241c40; --ink:#f1ecff; --soft:#cfc6ea; --line:#4a3d78; --gold:#ffd25e; --link:#b9d4ff; }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--night); color:var(--ink); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2rem 1.25rem 4rem; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 .25rem; letter-spacing:.02em; }
+  h2 { font-size:1.25rem; margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--line); }
+  h3 { font-size:1.05rem; margin:1.5rem 0 .25rem; color:var(--gold); }
+  p, li { color:var(--ink); }
+  .dim { color:var(--soft); font-size:.95rem; }
+  a { color:var(--link); text-underline-offset:3px; }
+  a:focus-visible { outline:3px solid var(--gold); outline-offset:2px; }
+  ul { padding-left:1.25rem; }
+  li { margin:.35rem 0; }
+  .short { background:var(--deep); border:2px solid var(--line); border-radius:6px; padding:1rem 1.25rem; margin:1.5rem 0; }
+  .short p { margin:.5rem 0; }
+  table { width:100%; border-collapse:collapse; margin:.75rem 0; font-size:.95rem; }
+  th, td { text-align:left; vertical-align:top; padding:.5rem .5rem; border-bottom:1px solid var(--line); }
+  th { color:var(--soft); font-weight:600; }
+  .gap { background:#3a2f5e; padding:0 .2em; border-radius:3px; }
+  @media (prefers-color-scheme: light) {
+    :root { --night:#f6f3ff; --deep:#ece6ff; --ink:#1d1733; --soft:#4b4268; --line:#c9bfe8; --gold:#7a4d00; --link:#2a4fb0; }
+    .gap { background:#e3dafc; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Puddlefish: privacy</h1>
+<p class="dim">Last changed: 24 December 2026</p>
+
+<div class="short">
+  <p><strong>The short version.</strong></p>
+  <p>Your game stays on your phone. There are no accounts, and we have no server, so we can't see what you do in the game.</p>
+  <p>The game has ads you can choose to watch for a reward. To show them, it uses Google's ad code, which collects some information about your device. The ads are not picked from what Google knows about you, and the game never asks to track you.</p>
+  <p>Game Center and the App Store are Apple's. Apple handles your sign-in, your scores on the weekly board and your payments.</p>
+  <p>If you write to us or report an ad, we get what you send, and we keep it only as long as we need it.</p>
+</div>
+
+<h2 id="who">Who we are</h2>
+<p>Puddlefish is a game made by Venetsia Krasteva. We are responsible for the data described on this page (under European law, the "controller"). Google and Apple are responsible for what they collect, under their own policies.</p>
+<p>Questions about this page, or about your data: <a href="mailto:venetsia.t.krasteva@gmail.com">venetsia.t.krasteva@gmail.com</a>. Help with the game: <a href="support.html">our help page</a>.</p>
+
+<h2 id="phone">What stays on your phone</h2>
+<p>The game keeps what it remembers on your phone, inside the game's own folder:</p>
+<ul>
+  <li>your progress: puddles, stars, coins, Scales, the fish you caught, your upgrades and your bar;</li>
+  <li>your settings: the sliders for rain and sounds, Calm, less movement;</li>
+  <li>the boss's tries and your best levels, and any level that couldn't reach Game Center yet;</li>
+  <li>a short list of the ads you watched, so you can report one: for each ad, the time, the reward, the name of the ad network and the ad's own ID. It keeps the last 30 days, at most 30 ads, and holds nothing about who you are;</li>
+  <li>a list of what you bought in the game, with the price and the day, so you can check it in Settings.</li>
+</ul>
+<p>None of it is sent to us. We never see it, unless you choose to send us an ad report (below). Google's ad code also keeps some of its own information on your phone, such as the choice you made in its consent form. If your phone backs up to iCloud or a computer, the game's files are in that backup, which belongs to you and Apple, not us.</p>
+
+<h2 id="ads">The ads</h2>
+<p>Puddlefish has only ads you choose to watch. An ad plays only when you tap a button that says it's an ad, and it gives you a small reward, like ten more seconds of rain or one more try at the boss. There are no ads in your first session, and at most 6 a day after that. An ad never gives you a cast, a Golden Bobber or a chance at a fish.</p>
+<p>The ads come from <strong>Google AdMob</strong>. Google's code inside the game collects:</p>
+<table>
+  <tr><th>What</th><th>For example</th></tr>
+  <tr><td>A device identifier</td><td>An identifier that Google describes as limited to this game or to our apps, which Google's code uses for ads and to count them. Not your phone's advertising identifier: the game never asks for that, so your phone keeps it hidden.</td></tr>
+  <tr><td>Your rough location</td><td>Worked out from your internet address, about as precise as a town or region. The game never asks for your location.</td></tr>
+  <tr><td>Which ads you saw</td><td>Which ads were shown to you.</td></tr>
+  <tr><td>How you used the ad</td><td>Taps on the ad, video views, and how the consent form was used.</td></tr>
+  <tr><td>Technical information</td><td>Crash reports, speed measurements and other technical checks of Google's code.</td></tr>
+</table>
+<p>Google uses this to show you ads, count them, stop fraud, measure and improve its ads, and pay us for the ads you watch. Google treats the identifier, the location, the ads you saw, how you used them and the speed measurements as linked to your device. Crash reports and the other technical checks are not linked to you.</p>
+<p><strong>The ads are not personalised.</strong> We ask Google to turn off ad personalisation for every ad in the game, for everyone. You may still see ads that fit the game or your region.</p>
+<p><strong>The game never asks to track you.</strong> It never shows Apple's "Allow to track" question, so your phone's advertising identifier stays hidden from Google's code.</p>
+<p><strong>In the European Economic Area, the UK and Switzerland,</strong> Google's consent form asks whether Google may store and read information on your device for its ads, before any ad can load. Whatever you choose, the ads stay not personalised. You can change your choice at any time (see <a href="#choices">Your choices</a>).</p>
+<p>Ads are limited to those suitable for teenagers.</p>
+<p>Google handles what it collects under its own policies: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. Google may process it in other countries, including the United States.</p>
+
+<h2 id="age">Your age</h2>
+<p>The game may ask Apple for your age range. Apple shares a range, never your birthday, and only if you or a parent agree. Only iPhones and iPads on iOS 26 or later can share it. The range stays on your phone and is never sent to us. Google never gets the range either: only the setting below.</p>
+<ul>
+  <li><strong>Under 13:</strong> if Apple tells the game you are under 13, the game tells Google with every ad that the player is a child, and asks only for ads suitable for all ages. Google then uses its protections for children, so the ads aren't based on your interests. Everything else in the game works the same, ad rewards included.</li>
+  <li><strong>13 to 17:</strong> Google is told only that the player is a teenager, so it uses its protections for teenagers with every ad.</li>
+  <li><strong>If the game doesn't know your age</strong> (an older iOS, or the range isn't shared): you get the normal ads, which are limited to ads suitable for teenagers and aren't personalised.</li>
+</ul>
+<p>Puddlefish has no chat and never asks you to type in a name, an email address, a photo or contacts, whatever your age.</p>
+
+<h2 id="game-center">Game Center</h2>
+<p>Game Center is Apple's, and you don't need it to play. If you're signed in, the boss's weekly board shows your Game Center nickname and your best level of the week, and the game sends that level to Game Center after each free try. Other players can see your Game Center nickname and your level on the board. Your friends' levels appear only if you allowed the game to see your friends. Apple's own <a href="https://www.apple.com/legal/privacy/data/en/game-center/">Game Center privacy page</a> explains what Apple shares.</p>
+<p>We keep none of it. The game reads the board on your phone to draw it.</p>
+
+<h2 id="purchases">Purchases</h2>
+<p>Everything sold in Puddlefish is bought through the App Store. Apple takes the payment. We never see your card, your name or your Apple account. The game checks what you bought on your phone, so it can give it to you and restore it on a new phone. Ask to Buy and Screen Time limits work as Apple sets them.</p>
+
+<h2 id="sharing">Sharing a clip</h2>
+<p>When you catch something special, the game can make a short clip. It goes only where you send it from your phone's share button, and that app's own rules apply there. The clip shows your catch and its odds, not your name. Nothing about it comes back to us.</p>
+
+<h2 id="report">Reporting an ad, and writing to us</h2>
+<p>If an ad seems wrong, tap <strong>REPORT THAT AD</strong> on the card after the ad, or go to <strong>Settings, REPORT AN AD</strong> and pick it from the list. The game opens an email for you to check, from your own email account, to venetsia.t.krasteva@gmail.com. (If your phone has no email account set up, it shows our address and lets you copy the report instead.) It holds the reason you pick, any words you add, the day and time of the ad, the reward it was for, the ad network, the ad's ID, the game's version, and your iPhone or iPad model and iOS version. Nothing is sent unless you tap Send. We use it only to find and block the ad.</p>
+<p>If you email us, we get your email address and what you write, and use them only to answer you.</p>
+
+<h2 id="never">What the game never does</h2>
+<ul>
+  <li>No account or login.</li>
+  <li>No location permission, contacts, camera, microphone or photo library reading.</li>
+  <li>No chat or messages between players.</li>
+  <li>No server of ours: the game doesn't send your play, your purchases or any counts to us.</li>
+  <li>No asking to track you across other companies' apps and websites.</li>
+</ul>
+
+<h2 id="keep">How long things are kept, and deleting them</h2>
+<ul>
+  <li><strong>Your game files:</strong> they're on your phone for as long as the game is. Deleting Puddlefish deletes them (copies in your phone's backups stay until those backups go). The ads list drops each ad after 30 days.</li>
+  <li><strong>What Google's ad code collected:</strong> Google keeps it as its privacy policy says. In Europe you can also withdraw your consent in the game (below).</li>
+  <li><strong>Game Center and purchases:</strong> Apple keeps them under its own <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</li>
+  <li><strong>Ad reports and emails you send us:</strong> we keep them only as long as we need to help you or block the ad, then delete them. Ask, and we delete them sooner.</li>
+</ul>
+
+<h2 id="choices">Your choices</h2>
+<ul>
+  <li><strong>Ads:</strong> you never have to watch one. Simply don't tap the ad buttons.</li>
+  <li><strong>Consent in Europe:</strong> open the game's Settings and tap <strong>Privacy choices</strong> to see or change what you told Google's consent form.</li>
+  <li><strong>Game Center:</strong> sign in or out, and choose whether games can see your friends, in your phone's Settings, under Game Center.</li>
+  <li><strong>Your age range:</strong> you or a parent decide whether apps may see it, in your phone's Settings.</li>
+  <li><strong>Everything at once:</strong> delete the game. Then nothing of yours stays with us, apart from any ad report or email you sent us, which we delete when you ask.</li>
+</ul>
+
+<h2 id="rights">Your rights, and why we may use your data</h2>
+<p>Wherever you live, you can ask us what data we hold about you, have it corrected or deleted, get a copy, object to how we use it, and withdraw any consent you gave. You can also complain to a data protection authority, for example the one in your country.</p>
+<p>The game itself gives us no data about you, so usually there is nothing for us to give you or delete. If you sent us an ad report or an email, we can show it to you or delete it. For what Google's ad code collected, Google's privacy policy explains how to ask Google. Write to us and we'll help you find your way.</p>
+<p>Why we may use data, under European law:</p>
+<ul>
+  <li><strong>Google storing and reading information on your device in Europe:</strong> your consent, given in Google's form. You can withdraw it at any time in Settings, Privacy choices.</li>
+  <li><strong>Showing the ads you ask to watch, and being paid for them:</strong> our legitimate interest in keeping the game free, and your tap on the ad button.</li>
+  <li><strong>Ad reports and emails:</strong> our legitimate interest in answering you and keeping bad ads out of the game.</li>
+</ul>
+<p>We only work with partners whose own privacy policies protect your data at least as well as this page does: Google for the ads, and Apple for Game Center and purchases.</p>
+
+<h2 id="changes">Changes to this page</h2>
+<p>If the game starts to collect anything new, we change this page and its date first, and say so in the game's update notes.</p>
+
+<h2 id="contact">Contact</h2>
+<p><a href="mailto:venetsia.t.krasteva@gmail.com">venetsia.t.krasteva@gmail.com</a></p>
+
+</main>
+</body>
+</html>
